@@ -1,0 +1,106 @@
+#
+# Be aware that even a small syntax error here can lead to failures in output.
+#
+
+template: "online-cv"
+skin: "blue"
+
+# Personal Information
+basic_info:
+
+    # Your full name
+    first_name: Christopher
+    last_name: Carver
+    
+    # Define yourself in 4-5 words
+    motto: Stop and Breathe along the way
+    
+    # focus
+    focus: Full  Stack
+    
+    # You have 1 paragraph to make a great impression, summarize your career.
+    summary: |
+      I am a full stack developers student with 4GeeksAcademy. I love the way they teacher
+    
+    # Your profile picture URL
+    # If you don't have it as a URL you can place the picture inside /static/profile-images/ and the generated link will be http://sep.breatheco.de/static/profile-images/<your file name>
+    avatar: https://avatars.githubusercontent.com/u/219476004?v=4
+
+    # Contact Information
+    email: chris.carver90@icloud.com #optional
+    phone: #optional
+    website: #optional
+    linkedin: https://www.linkedin.com/in/christopher-carver-b3a0a9268/ #optional
+    
+    #
+    # ******** IMPORTANT *******
+    # This github username will be use to generate your public profile URL like this: http://sep.breatheco.de/sharu725
+    github: Seeker90
+    
+    twitter: #optional
+    stack-overflow: # Number/Username, e.g. 123456/alandoe
+
+    # languages you speak, levels inculde: Native, Professional
+    languages:
+      - idiom: English
+        level: Native
+
+
+    # Interests or hobies
+    interests:
+      - item: Traveling
+
+      - item: Gaming
+
+      - item: Crocheting
+
+# Your previous education
+education:
+    - degree: BS in Cybersecurity
+      university: Purdue University Global
+      # optional
+      university_logo: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnHoj88K1wMCkG-mjUH0uDSqDDyqhw2szhTQ&s
+      time: 2023-2025
+      details: |
+        Bachelors in Criminal Justice Cybersecurity program focused on protection and dectection protocols
+   
+# Your previous job experiences or voluntier
+experiences:
+    - role: Admin Assistant Sr.
+      time: 2022-2025
+      company: Glenville State University
+      # optional
+      company_logo: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZfPhU3O7j4mDFNzyWEcbxwWR1TApg1E0tNg&s
+      details: |
+        Assistant to the Provosot of Campus and helped 5 different Departments on campus with Scheduling and student based activities.
+         
+# Your project portfolio
+projects:
+    intro: >
+      Help create and maintain a student portifolio system for Education department Students.
+    assignments:
+      - title: Watermark
+        # optional
+        project_logo: https://4geeks.co/wp-content/themes/4geeks/img/logos/4geeks-academy.svg
+        link: "#"
+        tagline: "#"
+
+skills:
+    toolset:
+      - name: Python & Django
+        level: 10%
+
+      - name: Javascript & jQuery
+        level: 5%
+
+      - name: Angular
+        level: 0%
+
+      - name: HTML5 & CSS
+        level: 40%
+
+      - name: Figma & Sketch
+        level: 0%
+
+      - name: Illustrator & Photoshop
+        level: 60%
